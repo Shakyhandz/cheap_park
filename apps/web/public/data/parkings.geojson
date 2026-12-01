@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "generatedAt": "2026-11-30T15:06:32.012Z",
+  "generatedAt": "2026-12-01T22:25:32.677Z",
   "cities": {
     "goteborg": {
       "source": "data.goteborg.se ParkingService v2.1",
@@ -20502,28 +20502,6 @@
         "accessible": false,
         "spaces": 0,
         "maxParkingMinutes": 30
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          11.963673,
-          57.699045
-        ]
-      },
-      "properties": {
-        "id": "gbg:1480 2015-01043",
-        "city": "goteborg",
-        "vehicle": "bilar",
-        "name": "Storgatan",
-        "provider": "Stadsmiljöförvaltningen",
-        "tariffId": "paid-h60-34-8-22-off2",
-        "rulesText": "34 kr/tim 8-22 alla dagar. Övrig tid: 2 kr/tim\nTidsbegränsningen gäller vardag utom dag före sön- och helgdag klockan 00.00 - 24.00.\nP-förbud måndagar klockan 08.00 - 10.00.",
-        "accessible": false,
-        "spaces": 10,
-        "maxParkingMinutes": 1440
       }
     },
     {
@@ -57271,28 +57249,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.940899,
-          57.69413
-        ]
-      },
-      "properties": {
-        "id": "gbg:1480 2026-02778",
-        "city": "goteborg",
-        "vehicle": "bilar",
-        "name": "Kompassgatan",
-        "provider": "Stadsmiljöförvaltningen",
-        "tariffId": "free-120min",
-        "rulesText": "P-förbud onsdagar klockan 09.00 - 12.00 udda veckor.",
-        "accessible": false,
-        "spaces": 9,
-        "maxParkingMinutes": 120
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           11.954242,
           57.634002
         ]
@@ -57396,6 +57352,28 @@
         "accessible": false,
         "spaces": 6,
         "maxParkingMinutes": 30
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.963664,
+          57.699051
+        ]
+      },
+      "properties": {
+        "id": "gbg:1480 2026-03446",
+        "city": "goteborg",
+        "vehicle": "bilar",
+        "name": "Storgatan",
+        "provider": "Stadsmiljöförvaltningen",
+        "tariffId": "paid-h60-34-8-22-off2",
+        "rulesText": "34 kr/tim 8-22 alla dagar. Övrig tid: 2 kr/tim\nTidsbegränsningen gäller vardag utom dag före sön- och helgdag klockan 00.00 - 24.00.\nP-förbud måndagar klockan 08.00 - 10.00.",
+        "accessible": false,
+        "spaces": 7,
+        "maxParkingMinutes": 1440
       }
     },
     {
