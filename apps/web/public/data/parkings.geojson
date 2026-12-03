@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "generatedAt": "2026-12-01T22:25:32.677Z",
+  "generatedAt": "2026-12-03T03:36:10.246Z",
   "cities": {
     "goteborg": {
       "source": "data.goteborg.se ParkingService v2.1",
@@ -36437,28 +36437,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.001066,
-          57.694616
-        ]
-      },
-      "properties": {
-        "id": "gbg:1480 2021-01820",
-        "city": "goteborg",
-        "vehicle": "bilar",
-        "name": "Laboratoriegatan",
-        "provider": "Stadsmiljöförvaltningen",
-        "tariffId": "free-120min",
-        "rulesText": "P-förbud tisdagar klockan 09.00 - 12.00 jämna veckor.",
-        "accessible": false,
-        "spaces": 51,
-        "maxParkingMinutes": 120
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           11.929465,
           57.617159
         ]
@@ -55482,6 +55460,28 @@
         "accessible": false,
         "spaces": 7,
         "maxParkingMinutes": 1440
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.001891,
+          57.693898
+        ]
+      },
+      "properties": {
+        "id": "gbg:1480 2026-00371",
+        "city": "goteborg",
+        "vehicle": "bilar",
+        "name": "Laboratoriegatan",
+        "provider": "Stadsmiljöförvaltningen",
+        "tariffId": "free-120min",
+        "rulesText": "P-förbud tisdagar klockan 09.00 - 12.00 jämna veckor.",
+        "accessible": false,
+        "spaces": 19,
+        "maxParkingMinutes": 120
       }
     },
     {
