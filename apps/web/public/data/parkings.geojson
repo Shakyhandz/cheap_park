@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "generatedAt": "2026-12-04T05:04:22.789Z",
+  "generatedAt": "2026-12-05T13:09:19.560Z",
   "cities": {
     "goteborg": {
       "source": "data.goteborg.se ParkingService v2.1",
