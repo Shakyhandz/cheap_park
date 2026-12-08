@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "generatedAt": "2026-12-07T14:57:30.551Z",
+  "generatedAt": "2026-12-08T15:20:34.012Z",
   "cities": {
     "goteborg": {
       "source": "data.goteborg.se ParkingService v2.1",
@@ -8490,28 +8490,6 @@
         "accessible": false,
         "spaces": 17,
         "maxParkingMinutes": 1440
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          11.970326,
-          57.691017
-        ]
-      },
-      "properties": {
-        "id": "gbg:1480 2007-04772",
-        "city": "goteborg",
-        "vehicle": "bilar",
-        "name": "Holtermansgatan",
-        "provider": "Stadsmiljöförvaltningen",
-        "tariffId": "free-30min",
-        "rulesText": "Inga regler tillgängliga",
-        "accessible": false,
-        "spaces": 4,
-        "maxParkingMinutes": 30
       }
     },
     {
@@ -51815,28 +51793,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.944705,
-          57.69963
-        ]
-      },
-      "properties": {
-        "id": "gbg:1480 2024-01249",
-        "city": "goteborg",
-        "vehicle": "bilar",
-        "name": "Första Långgatan",
-        "provider": "Stadsmiljöförvaltningen",
-        "tariffId": "paid-h60-24-8-22-off2",
-        "rulesText": "24 kr/tim 8-22 alla dagar. Övrig tid: 2 kr/tim\nTidsbegränsningen gäller vardag utom dag före sön- och helgdag klockan 00.00 - 24.00.\nP-förbud onsdagar klockan 02.00 - 07.00.",
-        "accessible": false,
-        "spaces": 17,
-        "maxParkingMinutes": 1440
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           11.920584,
           57.745915
         ]
@@ -54096,28 +54052,6 @@
         "accessible": false,
         "spaces": 9,
         "maxParkingMinutes": 30
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          12.010382,
-          57.726139
-        ]
-      },
-      "properties": {
-        "id": "gbg:1480 2025-01321",
-        "city": "goteborg",
-        "vehicle": "bilar",
-        "name": "Byfogdegatan",
-        "provider": "Stadsmiljöförvaltningen",
-        "tariffId": "free-60min",
-        "rulesText": "Inga regler tillgängliga",
-        "accessible": false,
-        "spaces": 0,
-        "maxParkingMinutes": 60
       }
     },
     {
@@ -57242,6 +57176,28 @@
         "accessible": false,
         "spaces": 0,
         "maxParkingMinutes": 30
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.010897,
+          57.726029
+        ]
+      },
+      "properties": {
+        "id": "gbg:1480 2026-02892",
+        "city": "goteborg",
+        "vehicle": "bilar",
+        "name": "Byfogdegatan",
+        "provider": "Stadsmiljöförvaltningen",
+        "tariffId": "free-60min",
+        "rulesText": "Inga regler tillgängliga",
+        "accessible": false,
+        "spaces": 0,
+        "maxParkingMinutes": 60
       }
     },
     {
